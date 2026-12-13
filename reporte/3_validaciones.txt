@@ -1,0 +1,14 @@
+leer_cuestionario | {"cuestionario_id": ""} | ✔ la herramienta la rechazó con un error claro
+leer_cuestionario | {"cuestionario_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_cuestionario | {"cuestionario_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_cuestionario | {"cuestionario_id": "C-101; DROP TABLE pacientes"} | ✔ la herramienta la rechazó con un error claro
+leer_cuestionario | {"cuestionario_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+evaluar_signos_y_triaje | {"cuestionario_id": "C-999", "sistolica": 120, "diastolica": | ✔ la herramienta la rechazó con un error claro
+evaluar_signos_y_triaje | {"cuestionario_id": "C-101", "sistolica": 500, "diastolica": | ✔ la herramienta la rechazó con un error claro
+evaluar_signos_y_triaje | {"cuestionario_id": "C-101", "sistolica": 70, "diastolica":  | ✔ la herramienta la rechazó con un error claro
+consultar_medicamento_fda | {"medicamento": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_medicamento_fda | {"medicamento": "../../admin"} | ✔ la herramienta la rechazó con un error claro
+consultar_medicamento_fda | {"medicamento": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | ✔ la herramienta la rechazó con un error claro
+consultar_protocolo_mcp | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_protocolo_mcp | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+notificar_medico_turno | {"destinatario": "no-es-un-correo", "asunto": "Alerta", "res | ✔ la herramienta la rechazó con un error claro

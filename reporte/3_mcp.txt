@@ -1,0 +1,32 @@
+{
+  "config": {
+    "supabase_expedientes": {
+      "transport": "streamable_http",
+      "url": "https://rkconnoeniaojtsitehy.supabase.co/functions/v1/mcp-expedientes"
+    }
+  },
+  "publica": [
+    {
+      "nombre": "guardar_expediente_preliminar",
+      "descripcion": "Guarda un expediente médico preliminar estructurado en la tabla expedientes_preliminares de Supabase (datos sintéticos, ",
+      "argumentos": {
+        "cuestionario_id": "string",
+        "paciente_id": "string",
+        "ta_sistolica": "integer",
+        "ta_diastolica": "integer",
+        "frecuencia_cardiaca": "integer",
+        "nivel_triaje": "string",
+        "medicamentos": "string",
+        "alertas_medicamentos": "string",
+        "resumen_clinico": "string"
+      }
+    },
+    {
+      "nombre": "consultar_expedientes_preliminares",
+      "descripcion": "Consulta los expedientes médicos preliminares guardados en Supabase. Pasa un paciente_id (ej. P-01), un cuestionario_id ",
+      "argumentos": {
+        "consulta": "string"
+      }
+    }
+  ]
+}

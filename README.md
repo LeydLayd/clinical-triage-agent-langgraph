@@ -24,13 +24,13 @@ En una clínica de atención primaria, el personal de enfermería realiza cuesti
 | Servicio | Tipo | Para qué |
 |---|---|---|
 | OpenFDA Drug Label API | API | Verificar advertencias e interacciones de los medicamentos reportados por el paciente. |
-| Servidor MCP en línea | MCP | Consultar documentación y protocolos externos mediante protocolo MCP. |
+| Supabase MCP (Edge Function) | MCP | Guardar expedientes médicos preliminares tras aprobación humana y consultar expedientes en Supabase mediante protocolo MCP. |
 
 ## Modelo y proveedor
 Gemini (`gemini-3.1-flash-lite`), nivel gratuito.
 
 ## Estructura
-`src/` código (p1 a p5 = una sección de la rúbrica cada uno) · `reporte/` evidencia generada · `.gitignore` · `env_example` · `requirements.txt`
+`src/` código (p1 a p5 = una sección de la rúbrica cada uno) · `supabase/functions/mcp-expedientes/` servidor MCP desplegado en Supabase · `reporte/` evidencia generada · `.gitignore` · `env_example` · `requirements.txt`
 
 ## Seguridad
 Ninguna llave está en el código: se leen del `.env`. Los datos son sintéticos.
